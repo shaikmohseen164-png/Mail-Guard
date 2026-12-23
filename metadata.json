@@ -1,0 +1,6 @@
+{
+  "name": "MailGuard",
+  "description": "On-device machine learning email spam detector with live classification metrics, confidence scoring, explainable token analysis, and user feedback retraining.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">MailGuard</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_inbox">Inbox</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_model">Model</string>
+    <string name="hero_subtitle">On-Device Naive Bayes + Heuristic Shield</string>
+    <string name="hero_title">Spam Classifier Telemetry</string>
+    <string name="label_accuracy">Accuracy</string>
+    <string name="label_precision">Precision</string>
+    <string name="label_recall">Recall</string>
+    <string name="label_f1">F1 Score</string>
+    <string name="label_confidence">Confidence</string>
+    <string name="label_confusion_matrix">Confusion Matrix</string>
+    <string name="label_confidence_dist">Confidence Distribution</string>
+    <string name="label_model_trend">Accuracy &amp; F1 Trend</string>
+    <string name="label_top_signals">Top Learned Signals</string>
+    <string name="verdict_spam">SPAM</string>
+    <string name="verdict_safe">SAFE</string>
+    <string name="action_mark_spam">Mark Spam</string>
+    <string name="action_mark_safe">Not Spam</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_analyze">Analyze Email</string>
+    <string name="action_save_inbox">Save to Inbox</string>
+    <string name="action_retrain">Retrain Model</string>
+    <string name="action_reset_model">Reset Baseline</string>
+    <string name="empty_inbox_title">No matching emails</string>
+    <string name="empty_inbox_desc">Try switching filters or scan a custom email to test the classifier.</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_hero_banner">MailGuard telemetry graphic</string>
+    <string name="cd_empty_illustration">No emails illustration</string>
+    <string name="cd_email_avatar">Sender monogram</string>
+    <string name="cd_theme_toggle">Toggle dark theme</string>
+</resources>
